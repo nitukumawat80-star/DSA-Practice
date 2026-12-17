@@ -1,10 +1,11 @@
-class Solution:
-    def strStr(self, haystack: str, needle: str) -> int:
-        a = len(haystack)
-        b = len(needle)
-
-        for i in range(a-b+1):
-            if haystack[i:b+i] == needle:
-                return i
-        return -1
-        
+class Solution(object):
+    def strStr(self, haystack, needle):
+        """
+        :type haystack: str
+        :type needle: str
+        :rtype: int
+        """
+        if needle in haystack:
+            return haystack.index(needle)
+        else:
+           return -1
